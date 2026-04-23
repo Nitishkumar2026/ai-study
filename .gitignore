@@ -1,0 +1,9 @@
+node_modules
+.env
+dist
+.DS_Store
+*.log
+.gemini
+package-lock.json
+C:\Users\nitis\.gemini\antigravity\brain\f5b1adf9-8688-457d-9718-a92e24e27565\
+C:\Users\nitis\.gemini\antigravity\knowledge\
